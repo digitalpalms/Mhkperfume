@@ -1,0 +1,31 @@
+/* ===== The Year of The Camel ===== */
+/* بدّل الروابط تحت برابط الملفات بعد ما ترفعها */
+
+@font-face {
+  font-family: 'YearOfTheCamel';
+  src: url('https://YOUR-LINK/TheYearofTheCamel-Regular.woff2') format('woff2');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: 'YearOfTheCamel';
+  src: url('https://YOUR-LINK/TheYearofTheCamel-Bold.woff2') format('woff2');
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* تطبيق الخط على المتجر بدون لمس الأيقونات */
+body,
+body *:not(i):not([class*="icon"]):not([class*="fa-"]):not(.material-icons) {
+  font-family: 'YearOfTheCamel', sans-serif !important;
+}
+
+/* العناوين والأزرار بالعريض */
+h1, h2, h3, h4, h5, h6,
+strong, b,
+button, .btn {
+  font-weight: 700;
+}
